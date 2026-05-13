@@ -4,7 +4,7 @@ const Guest = require('../models/Guest');
 const getByShortcode = async (req, res) => {
   try {
     const guest = await Guest.findOne({ shortcode: req.params.shortcode }).select(
-      'name email phone_number linkedin -_id'
+      'name email phone_number linkedin years_of_experience -_id'
     );
     if (!guest) return res.status(404).json({ message: 'Guest not found' });
     res.json(guest);

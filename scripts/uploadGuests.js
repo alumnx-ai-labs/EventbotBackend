@@ -73,6 +73,8 @@ function mapRow(raw) {
         'If yes to the previous question, please share the links to the Job Descriptions (JDs) or send an email to support@alumnx.com'
       ] || null,
     pass_type: raw['PassType'] || null,
+    years_of_experience:
+      raw['YearsOfExperience'] != null ? Number(raw['YearsOfExperience']) : null,
   };
 }
 

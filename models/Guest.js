@@ -41,6 +41,7 @@ const guestSchema = new mongoose.Schema(
     job_openings: { type: String, default: null },
     job_links: { type: String, default: null },
     pass_type: { type: String, default: null },
+    years_of_experience: { type: Number, default: null },
   },
   { timestamps: true }
 );
